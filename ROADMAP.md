@@ -1,0 +1,113 @@
+# Lumina Starter Roadmap
+
+## Phase 1 — Foundation
+Scaffold the minimum valid WordPress block theme inside
+wp-content/themes/lumina.
+
+Create:
+
+- style.css
+- functions.php
+- theme.json
+- templates/index.html
+- templates/page.html
+- templates/single.html
+- templates/404.html
+- parts/header.html
+- parts/footer.html
+- patterns/
+- assets/css/
+
+Do not create custom blocks or plugin functionality yet.
+
+Use valid WordPress block markup and explain every generated file in README.md.
+Run any available syntax or JSON validation after creating the files.
+
+---
+
+## Phase 2 — Site Structure
+
+Implement the initial Lumina design system in theme.json.
+
+Requirements:
+
+- content width: 760px
+- wide width: 1280px
+- semantic color tokens:
+  primary, primary-dark, foreground, muted, surface, background, border
+- fluid typography presets:
+  small, body, lead, h4, h3, h2, h1, display
+- spacing presets:
+  10, 20, 30, 40, 50, 60, 70, 80
+- global heading defaults
+- global button defaults
+- global image defaults
+- disable custom colors
+- disable arbitrary font sizes
+- restrict arbitrary spacing controls where practical
+
+Use WordPress preset values throughout.
+Do not add pattern files in this task.
+
+## Phase 3 — Site Structure
+Create a responsive header and footer using only core WordPress blocks.
+
+Header requirements:
+
+- Site Logo block
+- Navigation block
+- mobile overlay menu
+- optional CTA button
+- no custom menu JavaScript
+- accessible semantic structure
+- editable through the Site Editor
+
+Footer requirements:
+
+- logo or site title
+- navigation links
+- contact-information area
+- copyright area
+
+Store them as template parts.
+Use theme.json presets instead of arbitrary values.
+
+
+## Phase 4.1 — Create header and footer blocks
+
+Create two block patterns:
+
+1. Hero Centered
+2. Hero Split
+
+Requirements:
+
+- Compose them entirely from WordPress core blocks.
+- Store each pattern in its own PHP file under patterns/.
+- Include valid pattern headers.
+- Use Lumina theme.json presets.
+- Avoid hard-coded colors and pixel spacing.
+- Use realistic placeholder content.
+- Allow text, images, links, and button labels to be edited.
+- Protect structural containers using appropriate block locking.
+- Do not create custom blocks.
+- Do not add JavaScript.
+- Validate the PHP and inspect the block markup.
+
+
+
+## Phase 5 Validation and Testing
+
+Add local validation tooling for the Lumina block theme.
+
+Include scripts for:
+
+- PHP syntax checking
+- WordPress coding standards
+- JSON validation
+- CSS linting
+- JavaScript linting if JavaScript exists
+- theme packaging into a distributable ZIP
+
+Do not add a heavy frontend framework.
+Document all commands in README.md.
