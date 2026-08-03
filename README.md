@@ -69,7 +69,8 @@ The global block gap and horizontal root padding use preset `40`. Custom spacing
 - Buttons use the `primary` background and border, `background` text, the `body` type preset, and spacing presets `20` and `30`. Hover states use `primary-dark`.
 - Images have a consistent global corner radius.
 - Links use `primary`.
-- The footer uses `surface`.
+- The responsive header uses a logo and site title identity group, a core Navigation block with its mobile overlay, and an editable CTA button.
+- The full-width `surface` footer uses a responsive three-column core Columns layout for business details, social links, footer navigation, contact details, and a CTA. A separate footer bar contains editable copyright text.
 
 ## Files and directories
 
@@ -80,8 +81,8 @@ The global block gap and horizontal root padding use preset `40`. Custom spacing
 - `templates/page.html` renders singular pages with the title, featured image, and editable post content.
 - `templates/single.html` renders individual posts with metadata, featured image, content, categories, and previous/next navigation.
 - `templates/404.html` renders a not-found message and a core Search block between the global template parts.
-- `parts/header.html` provides the global header using core Site Logo, Site Title, and Navigation blocks.
-- `parts/footer.html` provides the global footer using core Group, Site Title, and Paragraph blocks.
+- `parts/header.html` provides the accessible global header using core Site Logo, Site Title, Navigation, and Buttons blocks. The Navigation block supplies the responsive mobile overlay without custom JavaScript.
+- `parts/footer.html` provides the full-width global footer using core Columns, Site Logo, Site Title, Social Icons, Navigation, contact, Buttons, and copyright blocks. Core Columns stack the three content areas on smaller screens.
 - `patterns/` is reserved for reusable static page-section patterns. It remains intentionally empty.
 - `assets/css/` is reserved for narrowly scoped CSS that cannot be expressed through `theme.json`. It remains intentionally empty.
 - `CHANGELOG.md` records notable theme changes by version.
@@ -104,4 +105,6 @@ The initial scaffold and design-system update were checked for:
 - Balanced WordPress block delimiters
 - Missing required files and directories
 - Stale preset references
-
+- Header and footer block delimiter balance
+- Core-only header and footer block usage
+- Template-part semantic landmarks and responsive navigation settings

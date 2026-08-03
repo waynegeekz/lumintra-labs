@@ -4,6 +4,13 @@ All notable changes to Lumintra Starter Theme are documented in this file.
 
 ## [1.0.0] - 2026-08-03
 
+### Header and footer structure
+
+- Added a responsive core-block header with site identity, mobile overlay navigation, and an editable CTA.
+- Rebuilt the footer as a responsive three-column layout with business details, social links, navigation, contact details, a CTA, and copyright content.
+- Added semantic header and footer landmarks and preset-based spacing, colors, and typography.
+- Kept navigation behavior native to WordPress with no custom JavaScript or PHP.
+
 ### Initial theme scaffold
 
 - Added the required WordPress theme metadata in `style.css`.
@@ -25,4 +32,3 @@ All notable changes to Lumintra Starter Theme are documented in this file.
 - Disabled custom colors, arbitrary font sizes, custom spacing sizes, and the corresponding default WordPress preset collections.
 - Updated the footer to use the semantic `surface` color preset.
 - Confirmed JSON validity, exact preset coverage, fluid typography configuration, editor-control restrictions, stale preset removal, and footer block delimiter balance.
-

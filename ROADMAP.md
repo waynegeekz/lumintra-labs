@@ -49,8 +49,13 @@ Requirements:
 Use WordPress preset values throughout.
 Do not add pattern files in this task.
 
-## Phase 3 — Site Structure
+## Phase 3 — Header and footer Structure
+
 Create a responsive header and footer using only core WordPress blocks.
+
+### Phase 3.1 — Header Template Part
+
+Create a responsive header using only core WordPress blocks.
 
 Header requirements:
 
@@ -62,18 +67,53 @@ Header requirements:
 - accessible semantic structure
 - editable through the Site Editor
 
-Footer requirements:
+**Acceptance Criteria**
 
+- [ ] Displays correctly on desktop
+- [ ] Mobile navigation works
+- [ ] Editable in Site Editor
+- [ ] No PHP warnings
+- [ ] README updated
+- [ ] CHANGELOG updated
+
+### Phase 3.2 — Footer Template Part
+
+Create a responsive footer using only core WordPress blocks.
+
+Footer requirements:
+- full width footer
+- constrained inner container
+- 3 column layout
+- Column 1:
+  - Site Logo
+  - Business Description
+  - Social Icons
+- Column 2:
+  - Footer Navigation
+- Column 3:
+  - Contact Information
+  - CTA Button (optional)
 - logo or site title
 - navigation links
 - contact-information area
 - copyright area
+- Stack into a single column on mobile.
+- Use only native WordPress blocks.
+- No custom JavaScript.
+- Use theme.json presets.
+- Store in `/parts/footer.html`.
+- editable through the Site Editor
 
-Store them as template parts.
-Use theme.json presets instead of arbitrary values.
+**Acceptance Criteria**
 
+- Responsive.
+- Editable through Site Editor.
+- Accessible.
+- Uses no custom PHP.
 
-## Phase 4.1 — Create header and footer blocks
+## Phase 4 - Components
+
+## Phase 4.1 — Create Hero Block Patterns
 
 Create two block patterns:
 
