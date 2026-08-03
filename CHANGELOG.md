@@ -1,0 +1,28 @@
+# Changelog
+
+All notable changes to Lumintra Starter Theme are documented in this file.
+
+## [1.0.0] - 2026-08-03
+
+### Initial theme scaffold
+
+- Added the required WordPress theme metadata in `style.css`.
+- Added minimal theme setup and text-domain loading in `functions.php`.
+- Added a version 3 `theme.json` configuration.
+- Added core-block templates for the index, pages, single posts, and 404 responses.
+- Added reusable header and footer template parts.
+- Added empty `patterns/` and `assets/css/` directories for future theme work.
+- Added theme documentation in `README.md`.
+- Confirmed PHP syntax, JSON syntax, required paths, and balanced block delimiters.
+
+### Lumina design system
+
+- Set the content width to `760px` and the wide width to `1280px`.
+- Added semantic `primary`, `primary-dark`, `foreground`, `muted`, `surface`, `background`, and `border` color presets.
+- Added fluid `small`, `body`, `lead`, `h4`, `h3`, `h2`, `h1`, and `display` typography presets.
+- Added spacing presets from `10` through `80`.
+- Added global heading, button, image, link, background, text, and layout defaults.
+- Disabled custom colors, arbitrary font sizes, custom spacing sizes, and the corresponding default WordPress preset collections.
+- Updated the footer to use the semantic `surface` color preset.
+- Confirmed JSON validity, exact preset coverage, fluid typography configuration, editor-control restrictions, stale preset removal, and footer block delimiter balance.
+
