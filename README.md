@@ -1,1 +1,107 @@
-# public
+# Lumintra Starter Theme
+
+Lumintra Starter Theme is a reusable native WordPress block-theme starter for small business marketing websites. It uses core blocks, block templates, template parts, and `theme.json` version 3. It does not include custom blocks, JavaScript, or plugin functionality.
+
+## Requirements
+
+- WordPress 6.6 or later
+- PHP 7.4 or later
+
+## Lumina design system
+
+The initial design system is defined in `theme.json`. Templates and future patterns should use these WordPress presets instead of hard-coded design values.
+
+### Layout
+
+| Width | Value |
+| --- | ---: |
+| Content | `760px` |
+| Wide | `1280px` |
+
+### Colors
+
+| Preset | Value | Intended use |
+| --- | --- | --- |
+| `primary` | `#2563eb` | Primary actions and links |
+| `primary-dark` | `#1d4ed8` | Hover and active emphasis |
+| `foreground` | `#18181b` | Primary text and headings |
+| `muted` | `#71717a` | Secondary text |
+| `surface` | `#f4f4f5` | Subtle section and component backgrounds |
+| `background` | `#ffffff` | Page background and inverse text |
+| `border` | `#d4d4d8` | Borders and separators |
+
+Custom colors, the default WordPress palette, gradients, and duotones are disabled.
+
+### Typography
+
+The theme uses a system sans-serif font stack. Every font-size preset is fluid between its minimum and maximum values.
+
+| Preset | Minimum | Maximum |
+| --- | ---: | ---: |
+| `small` | `0.8125rem` | `0.875rem` |
+| `body` | `1rem` | `1.125rem` |
+| `lead` | `1.125rem` | `1.375rem` |
+| `h4` | `1.25rem` | `1.5rem` |
+| `h3` | `1.5rem` | `2rem` |
+| `h2` | `2rem` | `2.75rem` |
+| `h1` | `2.5rem` | `3.75rem` |
+| `display` | `3rem` | `5rem` |
+
+Headings use the foreground color, a `700` weight, and a `1.15` line height. Heading levels map to the corresponding presets; H5 uses `lead`, and H6 uses `body`. Arbitrary font sizes and the default WordPress font-size presets are disabled.
+
+### Spacing
+
+| Preset | Value |
+| --- | ---: |
+| `10` | `0.25rem` |
+| `20` | `0.5rem` |
+| `30` | `0.75rem` |
+| `40` | `1rem` |
+| `50` | `1.5rem` |
+| `60` | `2rem` |
+| `70` | `3rem` |
+| `80` | `4.5rem` |
+
+The global block gap and horizontal root padding use preset `40`. Custom spacing sizes and the default WordPress spacing scale are disabled.
+
+### Global component defaults
+
+- Buttons use the `primary` background and border, `background` text, the `body` type preset, and spacing presets `20` and `30`. Hover states use `primary-dark`.
+- Images have a consistent global corner radius.
+- Links use `primary`.
+- The footer uses `surface`.
+
+## Files and directories
+
+- `style.css` contains the required WordPress theme header and compatibility metadata. Global design styles belong in `theme.json`, so no custom CSS is included yet.
+- `functions.php` guards against direct access and loads the `lumintra-starter-theme` text domain. It does not register blocks or add plugin-like behavior.
+- `theme.json` defines the version 3 design system, editor restrictions, content widths, global styles, and registered template parts.
+- `templates/index.html` is the required fallback template. It renders the global header and footer around an inherited post query with pagination and an empty-results message.
+- `templates/page.html` renders singular pages with the title, featured image, and editable post content.
+- `templates/single.html` renders individual posts with metadata, featured image, content, categories, and previous/next navigation.
+- `templates/404.html` renders a not-found message and a core Search block between the global template parts.
+- `parts/header.html` provides the global header using core Site Logo, Site Title, and Navigation blocks.
+- `parts/footer.html` provides the global footer using core Group, Site Title, and Paragraph blocks.
+- `patterns/` is reserved for reusable static page-section patterns. It remains intentionally empty.
+- `assets/css/` is reserved for narrowly scoped CSS that cannot be expressed through `theme.json`. It remains intentionally empty.
+- `CHANGELOG.md` records notable theme changes by version.
+
+## Development guidelines
+
+- Prefer WordPress core blocks and preset variables from `theme.json`.
+- Keep text, images, links, and button labels editable by clients.
+- Protect structural layouts only where necessary.
+- Add patterns for reusable static sections; use custom blocks only for genuinely structured or interactive functionality.
+- Keep persistent functionality outside the theme.
+- Avoid arbitrary colors, font sizes, and spacing values.
+
+## Validation
+
+The initial scaffold and design-system update were checked for:
+
+- PHP syntax
+- JSON syntax and required token coverage
+- Balanced WordPress block delimiters
+- Missing required files and directories
+- Stale preset references
+
