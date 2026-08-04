@@ -19,3 +19,23 @@ function lumina_setup() {
 }
 add_action( 'after_setup_theme', 'lumina_setup' );
 
+/**
+ * Enqueues the theme's shared frontend and editor stylesheet.
+ *
+ * @return void
+ */
+function lumina_enqueue_app_styles() {
+	$stylesheet_path = get_theme_file_path( '/assets/css/app.css' );
+
+	if ( ! file_exists( $stylesheet_path ) ) {
+		return;
+	}
+
+	wp_enqueue_style(
+		'lumintra-app',
+		get_theme_file_uri( '/assets/css/app.css' ),
+		array(),
+		(string) filemtime( $stylesheet_path )
+	);
+}
+add_action( 'enqueue_block_assets', 'lumina_enqueue_app_styles' );

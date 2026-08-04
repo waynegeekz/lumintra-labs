@@ -71,3 +71,15 @@ After completing every task:
 - Do not duplicate the README. The changelog records what changed, while the README describes the current project.
 - Do not use em dashes (`—`). Use commas or separate sentences instead.
 - Maintain reverse chronological order, with the newest changes appearing first.
+
+## Known Issues Reporting
+
+After completing every task:
+
+- Include a `Known Issues` section in the final handoff so issues can be reviewed before changes are committed.
+- List unresolved defects, architectural limitations, editor and frontend inconsistencies, validation gaps, and risks discovered during the task.
+- For each issue, identify the affected file or feature and briefly describe its impact or required follow-up.
+- State `None identified` when no known issues remain.
+- Do not hide an issue by describing a workaround as a complete fix.
+- Add durable project-level issues to the `Known Issues` section in `README.md`.
+- Remove resolved issues from `README.md` as part of the task that fixes them.

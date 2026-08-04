@@ -4,6 +4,32 @@ All notable changes to Lumintra Starter Theme are documented in this file.
 
 ## [1.0.0] - 2026-08-03
 
+### Development workflow
+
+- Added required known-issues reporting to every task handoff.
+- Documented the static block attribute and rendered-markup synchronization requirement.
+
+### Stylesheet architecture
+
+- Moved custom theme styles from `style.css` into `assets/css/app.css`.
+- Kept `style.css` focused on WordPress theme metadata.
+- Added a shared stylesheet enqueue for consistent frontend and block-editor rendering.
+- Added serialized block metadata for the header anchor and responsive visibility class.
+
+### Hero block patterns
+
+- Added centered and split hero patterns composed entirely from core WordPress blocks.
+- Added editable headlines, supporting copy, links, button labels, and a replaceable split-hero image.
+- Added preset-based colors, typography, spacing, and responsive layouts with protected structural containers.
+- Added a local SVG placeholder image for the split hero with no remote dependency.
+
+### Header and footer structure
+
+- Added a responsive core-block header with site identity, mobile overlay navigation, and an editable CTA.
+- Rebuilt the footer as a responsive three-column layout with business details, social links, navigation, contact details, a CTA, and copyright content.
+- Added semantic header and footer landmarks and preset-based spacing, colors, and typography.
+- Kept navigation behavior native to WordPress with no custom JavaScript or PHP.
+
 ### Initial theme scaffold
 
 - Added the required WordPress theme metadata in `style.css`.
@@ -25,4 +51,3 @@ All notable changes to Lumintra Starter Theme are documented in this file.
 - Disabled custom colors, arbitrary font sizes, custom spacing sizes, and the corresponding default WordPress preset collections.
 - Updated the footer to use the semantic `surface` color preset.
 - Confirmed JSON validity, exact preset coverage, fluid typography configuration, editor-control restrictions, stale preset removal, and footer block delimiter balance.
-
