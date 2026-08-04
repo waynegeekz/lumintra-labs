@@ -88,6 +88,7 @@ The global block gap and horizontal root padding use preset `40`. Custom spacing
 - `patterns/faq-accordion.php` provides an editable FAQ heading and four mutually exclusive core Details blocks using native disclosure behavior.
 - `patterns/how-it-works.php` provides a centered process introduction and four responsive, equal-height process cards with editable content and replaceable icons.
 - `patterns/pricing.php` provides three responsive pricing cards with native feature lists, bottom-aligned CTAs, and a CSS-emphasized marketing package.
+- `patterns/icon-cards.php` provides four responsive, equal-height white cards with replaceable icons and editable headings and descriptions. All blocks remain unlocked and movable.
 - `assets/images/hero-workspace.svg` is the local, replaceable placeholder image used by the split hero pattern.
 - `assets/images/process-*.svg` provides the four local process-card icons.
 - `assets/css/app.css` contains narrowly scoped theme styles that cannot be expressed through `theme.json`, including responsive visibility utilities, FAQ presentation, and the four-, two-, and one-column process grid.
@@ -99,7 +100,7 @@ The global block gap and horizontal root padding use preset `40`. Custom spacing
 
 - Prefer WordPress core blocks and preset variables from `theme.json`.
 - Keep text, images, links, and button labels editable by clients.
-- Use move and remove locking for the established Hero, FAQ, and How It Works components. Keep Pricing unlocked during active development.
+- Use move and remove locking for the established Hero, FAQ, and How It Works components. Keep Pricing and Icon Cards unlocked during active development.
 - Add patterns for reusable static sections; use custom blocks only for genuinely structured or interactive functionality.
 - Keep persistent functionality outside the theme.
 - Avoid arbitrary colors, font sizes, and spacing values.
@@ -112,6 +113,7 @@ The global block gap and horizontal root padding use preset `40`. Custom spacing
 - `functions.php` currently clears the theme pattern cache on every `init` request as a temporary development helper. Remove this helper before production to avoid unnecessary work on every request.
 - The How It Works grid depends on the serialized `lumintra-process-grid` and `lumintra-process-card` classes remaining synchronized with the rendered block classes.
 - The Pricing layout and featured-package treatment depend on its serialized `lumintra-pricing-*` classes remaining synchronized with the rendered block classes.
+- The Icon Cards layout depends on the serialized `lumintra-icon-cards-*` and `lumintra-icon-card*` classes remaining synchronized with the rendered block classes.
 - The `body` typography preset in `theme.json` currently uses the unitless value `1` for its size and fluid maximum, while this README documents `1.125rem`. The preset should be corrected before production because unitless CSS font sizes are invalid.
 - The existing Hero Centered, Hero Split, and FAQ patterns still contain inline or serialized styles from earlier development. They should be migrated to synchronized classes in `assets/css/app.css`.
 
@@ -133,3 +135,4 @@ The initial scaffold and design-system update were checked for:
 - How It Works pattern PHP syntax, metadata, card order, core-block usage, SVG validity, responsive column counts, and equal card heights
 - Pricing pattern PHP syntax, translation escaping, block serialization, class synchronization, native list usage, CTA alignment, featured-card treatment, design-token output, and responsive column counts
 - Expected move and remove locks for Hero Centered, Hero Split, FAQ Accordion, and How It Works, with Pricing left unlocked
+- Icon Cards pattern PHP syntax, translation escaping, block serialization, exact card structure, unlocked editing, class synchronization, preset usage, and responsive column counts

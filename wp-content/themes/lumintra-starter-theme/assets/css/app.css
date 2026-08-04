@@ -261,3 +261,49 @@
 		margin-top: 1em;
 	}
 }
+
+/*
+ * Icon Cards.
+ */
+.lumintra-icon-cards.wp-block-group {
+	padding-top: var(--wp--preset--spacing--80);
+	padding-bottom: var(--wp--preset--spacing--80);
+}
+
+.lumintra-icon-cards-grid.wp-block-group {
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	align-items: stretch;
+	gap: var(--wp--preset--spacing--40);
+}
+
+.lumintra-icon-card.wp-block-group {
+	box-sizing: border-box;
+	height: 100%;
+	gap: var(--wp--preset--spacing--40);
+	padding: var(--wp--preset--spacing--50);
+	border-radius: var(--wp--preset--border-radius--card);
+	box-shadow: var(--wp--preset--shadow--card);
+}
+
+.lumintra-icon-card-image.wp-block-image {
+	width: var(--wp--preset--spacing--80);
+	margin: 0;
+}
+
+.lumintra-icon-card-image.wp-block-image img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+@media (max-width: 1024px) {
+	.lumintra-icon-cards-grid.wp-block-group {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 600px) {
+	.lumintra-icon-cards-grid.wp-block-group {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}

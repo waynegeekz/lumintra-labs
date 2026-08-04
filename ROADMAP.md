@@ -241,6 +241,31 @@ Acceptance criteria:
 - Preserves valid block serialization.
 - Passes PHP, JSON, class synchronization, design-token, and responsive browser validation.
 
+## Phase 4.5 - Create Icon Cards Pattern
+
+Create one reusable pattern containing four icon cards.
+
+Requirements:
+
+- Compose the pattern entirely from native WordPress blocks.
+- Give every card a white background, replaceable icon, editable heading, and editable description.
+- Keep the section, grid, cards, and content unlocked so editors can move or remove every block.
+- Use synchronized descriptive classes and keep all presentation in `assets/css/app.css`.
+- Use `theme.json` preset variables for colors, spacing, shadows, and radii.
+- Do not add inline HTML styles or serialized block `style` attributes.
+- Do not add custom JavaScript, a custom block, or custom PHP behavior.
+- Translate and escape every visible PHP string with the `lumintra-starter-theme` text domain.
+
+Acceptance criteria:
+
+- Contains exactly four cards in a movable grid.
+- Displays four columns on desktop, two on tablet, and one on mobile.
+- Maintains consistent spacing and equal card heights within each row.
+- Keeps icons, headings, and descriptions editable in the Site Editor.
+- Contains no move, remove, or template locking.
+- Preserves valid Gutenberg block serialization.
+- Passes PHP, class synchronization, preset usage, and responsive layout validation.
+
 ## Phase 5 Validation and Testing
 
 Add local validation tooling for the Lumina block theme.

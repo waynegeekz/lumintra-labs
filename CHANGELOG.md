@@ -4,6 +4,13 @@ All notable changes to Lumintra Starter Theme are documented in this file.
 
 ## [1.0.0] - 2026-08-03
 
+### Icon Cards pattern
+
+- Added a reusable four-card pattern with replaceable icons, editable headings, and editable descriptions.
+- Added responsive four-, two-, and one-column layouts with equal-height white cards.
+- Kept the pattern, cards, and card content unlocked so editors can move or remove every block.
+- Added preset-based presentation in `assets/css/app.css` without inline styles.
+
 ### Component editing
 
 - Restored move and remove locks for Hero Centered, Hero Split, FAQ Accordion, and How It Works.
