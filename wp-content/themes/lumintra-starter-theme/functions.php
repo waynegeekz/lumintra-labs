@@ -39,3 +39,11 @@ function lumina_enqueue_app_styles() {
 	);
 }
 add_action( 'enqueue_block_assets', 'lumina_enqueue_app_styles' );
+
+/**
+ * Temporary for dev mode
+ */
+add_action('init', function (): void {
+	$theme = wp_get_theme();
+	$theme->delete_pattern_cache();
+});
