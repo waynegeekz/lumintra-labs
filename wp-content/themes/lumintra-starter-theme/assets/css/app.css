@@ -1,0 +1,23 @@
+/**
+ * Theme styles that cannot be expressed through theme.json.
+ */
+
+#header-top {
+	padding: 0.3em 0;
+}
+
+@media (max-width: 781px) {
+	.hide-mobile {
+		display: none !important;
+	}
+}
+
+@media (min-width: 782px) {
+	.hide-desktop {
+		display: none !important;
+	}
+
+	.lum-block-group {
+		padding: var(--wp--preset--spacing--20) 0;
+	}
+}

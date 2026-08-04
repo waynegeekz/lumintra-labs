@@ -125,7 +125,7 @@ Requirements:
 - Compose them entirely from WordPress core blocks.
 - Store each pattern in its own PHP file under patterns/.
 - Include valid pattern headers.
-- Use Lumina theme.json presets.
+- Use Lumintra theme.json presets.
 - Avoid hard-coded colors and pixel spacing.
 - Use realistic placeholder content.
 - Allow text, images, links, and button labels to be edited.

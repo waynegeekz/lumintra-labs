@@ -74,8 +74,8 @@ The global block gap and horizontal root padding use preset `40`. Custom spacing
 
 ## Files and directories
 
-- `style.css` contains the required WordPress theme header and compatibility metadata. Global design styles belong in `theme.json`, so no custom CSS is included yet.
-- `functions.php` guards against direct access and loads the `lumintra-starter-theme` text domain. It does not register blocks or add plugin-like behavior.
+- `style.css` contains only the required WordPress theme header and compatibility metadata.
+- `functions.php` guards against direct access, loads the `lumintra-starter-theme` text domain, and enqueues the shared application stylesheet for the frontend and block editor.
 - `theme.json` defines the version 3 design system, editor restrictions, content widths, global styles, and registered template parts.
 - `templates/index.html` is the required fallback template. It renders the global header and footer around an inherited post query with pagination and an empty-results message.
 - `templates/page.html` renders singular pages with the title, featured image, and editable post content.
@@ -83,8 +83,10 @@ The global block gap and horizontal root padding use preset `40`. Custom spacing
 - `templates/404.html` renders a not-found message and a core Search block between the global template parts.
 - `parts/header.html` provides the accessible global header using core Site Logo, Site Title, Navigation, and Buttons blocks. The Navigation block supplies the responsive mobile overlay without custom JavaScript.
 - `parts/footer.html` provides the full-width global footer using core Columns, Site Logo, Site Title, Social Icons, Navigation, contact, Buttons, and copyright blocks. Core Columns stack the three content areas on smaller screens.
-- `patterns/` is reserved for reusable static page-section patterns. It remains intentionally empty.
-- `assets/css/` is reserved for narrowly scoped CSS that cannot be expressed through `theme.json`. It remains intentionally empty.
+- `patterns/hero-centered.php` provides a centered hero with editable eyebrow text, heading, supporting copy, and two calls to action.
+- `patterns/hero-split.php` provides a responsive two-column hero with editable copy, calls to action, and an image.
+- `assets/images/hero-workspace.svg` is the local, replaceable placeholder image used by the split hero pattern.
+- `assets/css/app.css` contains narrowly scoped theme styles that cannot be expressed through `theme.json`, including responsive visibility utilities.
 - `CHANGELOG.md` records notable theme changes by version.
 
 ## Development guidelines
@@ -95,6 +97,10 @@ The global block gap and horizontal root padding use preset `40`. Custom spacing
 - Add patterns for reusable static sections; use custom blocks only for genuinely structured or interactive functionality.
 - Keep persistent functionality outside the theme.
 - Avoid arbitrary colors, font sizes, and spacing values.
+
+## Known Issues
+
+- Custom IDs and CSS classes in static block markup must remain synchronized with the block attributes serialized in the opening block comment. In `parts/header.html`, editing `header-top` or `hide-mobile` only in the rendered HTML can trigger an invalid-block warning in the Site Editor. Make these changes through the editor or update both representations together.
 
 ## Validation
 
@@ -108,3 +114,5 @@ The initial scaffold and design-system update were checked for:
 - Header and footer block delimiter balance
 - Core-only header and footer block usage
 - Template-part semantic landmarks and responsive navigation settings
+- Pattern PHP syntax and required metadata headers
+- Hero pattern block delimiter balance, core-block usage, preset usage, and structural locking

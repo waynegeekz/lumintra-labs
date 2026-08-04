@@ -3,6 +3,10 @@
 	"version": 3,
 	"settings": {
 		"appearanceTools": false,
+		"background": {
+			"backgroundImage": true,
+			"backgroundSize": true
+		},
 		"color": {
 			"custom": false,
 			"customDuotone": false,
@@ -122,11 +126,11 @@
 				},
 				{
 					"fluid": {
-						"max": "1.125rem",
+						"max": "1",
 						"min": "1rem"
 					},
 					"name": "Body",
-					"size": "1.125rem",
+					"size": "1",
 					"slug": "body"
 				},
 				{
@@ -196,7 +200,7 @@
 			"button": {
 				"border": {
 					"color": "var:preset|color|primary",
-					"radius": "0.375rem",
+					"radius": "50px",
 					"width": "1px"
 				},
 				"color": {
@@ -206,13 +210,13 @@
 				"spacing": {
 					"padding": {
 						"bottom": "var:preset|spacing|40",
-						"left": "var:preset|spacing|40",
-						"right": "var:preset|spacing|40",
+						"left": "var:preset|spacing|50",
+						"right": "var:preset|spacing|50",
 						"top": "var:preset|spacing|40"
 					}
 				},
 				"typography": {
-					"fontSize": "var:preset|font-size|body",
+					"fontSize": "var:preset|font-size|small",
 					"fontWeight": "600",
 					"lineHeight": "1"
 				},
@@ -275,6 +279,11 @@
 			"core/image": {
 				"border": {
 					"radius": "0.5rem"
+				}
+			},
+			"core/navigation": {
+				"typography": {
+				"fontSize": "var:preset|font-size|small"
 				}
 			}
 		},
