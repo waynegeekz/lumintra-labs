@@ -2,6 +2,15 @@
  * Theme styles that cannot be expressed through theme.json.
  */
 
+ /**
+ * Override WP CSS Styles
+ */
+ .has-muted-color {
+	font-weight: 400;
+ }
+
+
+
 #header-top {
 	padding: 0.3em 0;
 }
@@ -78,4 +87,64 @@
 
 .wp-block-details[open] > summary::after {
 	transform: rotate(45deg);
+}
+
+
+
+
+
+/*
+ * How It Works process grid.
+ */
+.lumintra-how-it-works.wp-block-group {
+	padding-top: var(--wp--preset--spacing--80);
+	padding-bottom: var(--wp--preset--spacing--80);
+}
+
+.lumintra-process-badge {
+	margin: 0;
+	padding: var(--wp--preset--spacing--10) var(--wp--preset--spacing--30);
+	border-radius: 50px;
+}
+
+.lumintra-process-grid.wp-block-group {
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	align-items: stretch;
+	gap: var(--wp--preset--spacing--40);
+	margin-top: var(--wp--preset--spacing--70);
+}
+
+.lumintra-process-card.wp-block-group {
+	box-sizing: border-box;
+	height: 100%;
+	font-weight: bold;
+	gap: var(--wp--preset--spacing--40);
+	padding: var(--wp--preset--spacing--50);
+}
+
+.lumintra-process-card p:first-child{	
+	text-transform: uppercase;
+}
+
+.lumintra-process-icon.wp-block-image {
+	margin-bottom: 0;
+	width: var(--wp--preset--spacing--80);
+}
+
+.lumintra-process-icon.wp-block-image img {
+	display: block;
+	height: auto;
+	width: 80%;
+}
+
+@media (max-width: 1024px) {
+	.lumintra-process-grid.wp-block-group {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 600px) {
+	.lumintra-process-grid.wp-block-group {
+		grid-template-columns: minmax(0, 1fr);
+	}
 }

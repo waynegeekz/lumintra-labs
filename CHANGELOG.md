@@ -4,6 +4,15 @@ All notable changes to Lumintra Starter Theme are documented in this file.
 
 ## [1.0.0] - 2026-08-03
 
+### How It Works pattern
+
+- Added a reusable How It Works pattern with an editable badge, centered introduction, and four process cards.
+- Added local replaceable icons for Consultation, Discovery Call, Design and Development, and Go Live.
+- Added responsive four-, two-, and one-column grid rules with equal-height cards.
+- Kept all pattern presentation in `assets/css/app.css` with synchronized descriptive block classes and no inline styles.
+- Added the How It Works scope and acceptance criteria to the project roadmap.
+- Documented the process-grid class dependency and temporary development pattern-cache helper.
+
 ### FAQ accordion pattern
 
 - Added a responsive FAQ pattern with an editable heading and four core Details blocks.

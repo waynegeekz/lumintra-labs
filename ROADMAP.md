@@ -163,6 +163,58 @@ Acceptance criteria:
 - Uses no PHP for accordion behavior.
 - Passes PHP syntax and serialized block-markup validation.
 
+## Phase 4.3 - Create How It Works Pattern
+
+Create one reusable How It Works process pattern.
+
+Section structure:
+
+- Add a short `HOW IT WORKS` badge.
+- Add a centered section heading.
+- Add a short centered description below the heading.
+- Add a responsive four-card process grid below the description.
+
+Each process card must contain, in this order:
+
+1. A small step label.
+2. A large, replaceable icon.
+3. The step title.
+4. A concise editable description.
+
+Process steps:
+
+1. Step 01, Consultation.
+2. Step 02, Discovery Call.
+3. Step 03, Design and Development.
+4. Step 04, Go Live.
+
+Requirements:
+
+- Compose the pattern entirely from WordPress core blocks.
+- Store the pattern in `patterns/how-it-works.php`.
+- Include a valid pattern header.
+- Use local SVG assets for the process icons.
+- Keep the badge, heading, description, labels, titles, descriptions, and images editable in the Site Editor.
+- Protect structural containers with appropriate block locking.
+- Use synchronized descriptive classes for custom presentation.
+- Keep all presentation rules in `assets/css/app.css`.
+- Use WordPress preset variables for colors, typography, spacing, and widths.
+- Do not add inline HTML styles or serialized block `style` attributes.
+- Do not create a custom block.
+- Do not add custom JavaScript.
+
+Acceptance criteria:
+
+- Displays four columns on large desktop screens.
+- Displays two columns on tablet screens.
+- Displays one column on mobile screens.
+- Maintains consistent spacing and equal card heights within each row.
+- Produces no horizontal overflow at supported widths.
+- Remains editable through the Site Editor.
+- Contains no inline or serialized pattern styles.
+- Uses no custom JavaScript or custom block.
+- Passes PHP syntax, SVG validation, block-markup validation, and responsive browser checks.
+
 ## Phase 5 Validation and Testing
 
 Add local validation tooling for the Lumina block theme.

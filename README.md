@@ -86,8 +86,11 @@ The global block gap and horizontal root padding use preset `40`. Custom spacing
 - `patterns/hero-centered.php` provides a centered hero with editable eyebrow text, heading, supporting copy, and two calls to action.
 - `patterns/hero-split.php` provides a responsive two-column hero with editable copy, calls to action, and an image.
 - `patterns/faq-accordion.php` provides an editable FAQ heading and four mutually exclusive core Details blocks using native disclosure behavior.
+- `patterns/how-it-works.php` provides a centered process introduction and four responsive, equal-height process cards with editable content and replaceable icons.
 - `assets/images/hero-workspace.svg` is the local, replaceable placeholder image used by the split hero pattern.
-- `assets/css/app.css` contains narrowly scoped theme styles that cannot be expressed through `theme.json`, including responsive visibility utilities.
+- `assets/images/process-*.svg` provides the four local process-card icons.
+- `assets/css/app.css` contains narrowly scoped theme styles that cannot be expressed through `theme.json`, including responsive visibility utilities, FAQ presentation, and the four-, two-, and one-column process grid.
+- `ROADMAP.md` defines the implementation phases and acceptance criteria for the starter theme and reusable components.
 - `CHANGELOG.md` records notable theme changes by version.
 
 ## Development guidelines
@@ -98,11 +101,14 @@ The global block gap and horizontal root padding use preset `40`. Custom spacing
 - Add patterns for reusable static sections; use custom blocks only for genuinely structured or interactive functionality.
 - Keep persistent functionality outside the theme.
 - Avoid arbitrary colors, font sizes, and spacing values.
+- Keep pattern markup free of inline styles. Use synchronized descriptive block classes and define presentation in `assets/css/app.css` with `theme.json` preset variables.
 
 ## Known Issues
 
 - Custom IDs and CSS classes in static block markup must remain synchronized with the block attributes serialized in the opening block comment. In `parts/header.html`, editing `header-top` or `hide-mobile` only in the rendered HTML can trigger an invalid-block warning in the Site Editor. Make these changes through the editor or update both representations together.
 - Every FAQ pattern instance uses the shared Details name `lumintra-faq`. If the pattern is inserted more than once on the same page, opening an item in one instance can close an open item in another instance because native named Details elements form one disclosure group.
+- `functions.php` currently clears the theme pattern cache on every `init` request as a temporary development helper. Remove this helper before production to avoid unnecessary work on every request.
+- The How It Works grid depends on the serialized `lumintra-process-grid` and `lumintra-process-card` classes remaining synchronized with the rendered block classes.
 
 ## Validation
 
@@ -119,3 +125,4 @@ The initial scaffold and design-system update were checked for:
 - Pattern PHP syntax and required metadata headers
 - Hero pattern block delimiter balance, core-block usage, preset usage, and structural locking
 - FAQ pattern PHP syntax, metadata, exact item count, core Details attributes, semantic output, and responsive overflow
+- How It Works pattern PHP syntax, metadata, card order, core-block usage, SVG validity, responsive column counts, and equal card heights
