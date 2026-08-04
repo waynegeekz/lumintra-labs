@@ -21,3 +21,61 @@
 		padding: var(--wp--preset--spacing--20) 0;
 	}
 }
+
+
+
+/*
+* Animate accordion 
+*/
+.wp-block-details::details-content {
+	height: 0;
+	overflow: clip;
+	opacity: 0;
+	transition:
+		height 250ms ease,
+		opacity 200ms ease,
+		content-visibility 250ms ease allow-discrete;
+}
+
+.wp-block-details[open]::details-content {
+	height: auto;
+	opacity: 1;
+}
+
+@supports (interpolate-size: allow-keywords) {
+	:root {
+		interpolate-size: allow-keywords;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.wp-block-details::details-content {
+		transition: none;
+	}
+}
+
+
+.wp-block-details > summary {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	cursor: pointer;
+	list-style: none;
+}
+
+.wp-block-details > summary::-webkit-details-marker {
+	display: none;
+}
+
+.wp-block-details > summary::after {
+	content: "+";
+	flex-shrink: 0;
+	font-size: 1.5rem;
+	line-height: 1;
+	transition: transform 250ms ease;
+}
+
+.wp-block-details[open] > summary::after {
+	transform: rotate(45deg);
+}

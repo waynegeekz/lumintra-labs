@@ -134,7 +134,34 @@ Requirements:
 - Do not add JavaScript.
 - Validate the PHP and inspect the block markup.
 
+## Phase 4.2 - Create FAQ Accordion Pattern
 
+Create one reusable FAQ accordion pattern.
+
+Requirements:
+
+- Add a section heading followed immediately by the accordion.
+- Add four FAQ items with realistic placeholder questions and answers.
+- Compose the component entirely from WordPress core blocks.
+- Use the core Details block for each accordion item.
+- Use one shared Details `name` attribute so only one item is expanded at a time.
+- Store the pattern in its own PHP file under `patterns/`.
+- Include a valid pattern header.
+- Use Lumintra `theme.json` presets.
+- Keep the heading, questions, and answers editable in the Site Editor.
+- Do not create a custom block.
+- Do not add custom JavaScript.
+- Do not add custom PHP functionality.
+
+Acceptance criteria:
+
+- Responsive at desktop, tablet, and mobile widths.
+- Editable through the Site Editor.
+- Uses accessible native `details` and `summary` elements.
+- Contains exactly four FAQ items.
+- Uses no custom JavaScript or custom block.
+- Uses no PHP for accordion behavior.
+- Passes PHP syntax and serialized block-markup validation.
 
 ## Phase 5 Validation and Testing
 

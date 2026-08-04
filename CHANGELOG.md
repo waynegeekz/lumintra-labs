@@ -4,6 +4,13 @@ All notable changes to Lumintra Starter Theme are documented in this file.
 
 ## [1.0.0] - 2026-08-03
 
+### FAQ accordion pattern
+
+- Added a responsive FAQ pattern with an editable heading and four core Details blocks.
+- Added native mutually exclusive disclosure behavior using a shared Details name.
+- Used semantic Details and Summary markup without custom JavaScript, custom blocks, or PHP behavior.
+- Documented the disclosure-group scope when multiple FAQ patterns appear on one page.
+
 ### Development workflow
 
 - Added required known-issues reporting to every task handoff.

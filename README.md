@@ -85,6 +85,7 @@ The global block gap and horizontal root padding use preset `40`. Custom spacing
 - `parts/footer.html` provides the full-width global footer using core Columns, Site Logo, Site Title, Social Icons, Navigation, contact, Buttons, and copyright blocks. Core Columns stack the three content areas on smaller screens.
 - `patterns/hero-centered.php` provides a centered hero with editable eyebrow text, heading, supporting copy, and two calls to action.
 - `patterns/hero-split.php` provides a responsive two-column hero with editable copy, calls to action, and an image.
+- `patterns/faq-accordion.php` provides an editable FAQ heading and four mutually exclusive core Details blocks using native disclosure behavior.
 - `assets/images/hero-workspace.svg` is the local, replaceable placeholder image used by the split hero pattern.
 - `assets/css/app.css` contains narrowly scoped theme styles that cannot be expressed through `theme.json`, including responsive visibility utilities.
 - `CHANGELOG.md` records notable theme changes by version.
@@ -101,6 +102,7 @@ The global block gap and horizontal root padding use preset `40`. Custom spacing
 ## Known Issues
 
 - Custom IDs and CSS classes in static block markup must remain synchronized with the block attributes serialized in the opening block comment. In `parts/header.html`, editing `header-top` or `hide-mobile` only in the rendered HTML can trigger an invalid-block warning in the Site Editor. Make these changes through the editor or update both representations together.
+- Every FAQ pattern instance uses the shared Details name `lumintra-faq`. If the pattern is inserted more than once on the same page, opening an item in one instance can close an open item in another instance because native named Details elements form one disclosure group.
 
 ## Validation
 
@@ -116,3 +118,4 @@ The initial scaffold and design-system update were checked for:
 - Template-part semantic landmarks and responsive navigation settings
 - Pattern PHP syntax and required metadata headers
 - Hero pattern block delimiter balance, core-block usage, preset usage, and structural locking
+- FAQ pattern PHP syntax, metadata, exact item count, core Details attributes, semantic output, and responsive overflow
