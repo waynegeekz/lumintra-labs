@@ -4,6 +4,19 @@ All notable changes to Lumintra Starter Theme are documented in this file.
 
 ## [1.0.0] - 2026-08-03
 
+### Component editing
+
+- Restored move and remove locks for Hero Centered, Hero Split, FAQ Accordion, and How It Works.
+- Kept Pricing unlocked for easier Site Editor changes during active development.
+
+### Pricing pattern
+
+- Added a reusable three-package Pricing pattern composed of native Gutenberg blocks.
+- Added CSS-generated feature checks, bottom-aligned CTAs, and a highlighted marketing package.
+- Added three-, two-, and one-column responsive pricing layouts with equal-height cards.
+- Added reusable card and pill radius presets, card shadow presets, and a generated thin-border variable.
+- Raised the minimum supported WordPress version to 6.9 for border-radius preset support.
+
 ### How It Works pattern
 
 - Added a reusable How It Works pattern with an editable badge, centered introduction, and four process cards.

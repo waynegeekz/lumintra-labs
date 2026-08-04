@@ -129,7 +129,7 @@ Requirements:
 - Avoid hard-coded colors and pixel spacing.
 - Use realistic placeholder content.
 - Allow text, images, links, and button labels to be edited.
-- Protect structural containers using appropriate block locking.
+- Protect the established Hero structural containers with move and remove block locking.
 - Do not create custom blocks.
 - Do not add JavaScript.
 - Validate the PHP and inspect the block markup.
@@ -195,7 +195,7 @@ Requirements:
 - Include a valid pattern header.
 - Use local SVG assets for the process icons.
 - Keep the badge, heading, description, labels, titles, descriptions, and images editable in the Site Editor.
-- Protect structural containers with appropriate block locking.
+- Protect all How It Works blocks with move and remove block locking.
 - Use synchronized descriptive classes for custom presentation.
 - Keep all presentation rules in `assets/css/app.css`.
 - Use WordPress preset variables for colors, typography, spacing, and widths.
@@ -214,6 +214,32 @@ Acceptance criteria:
 - Contains no inline or serialized pattern styles.
 - Uses no custom JavaScript or custom block.
 - Passes PHP syntax, SVG validation, block-markup validation, and responsive browser checks.
+
+## Phase 4.4 - Create Pricing Pattern
+
+Create one reusable Pricing pattern with three packages.
+
+Requirements:
+
+- Add a centered badge, heading, and introductory paragraph.
+- Add three equal-height pricing cards using native Gutenberg blocks.
+- Keep each package badge, heading, description, native List block, and CTA editable.
+- Align each CTA to the bottom of its card.
+- Generate checklist icons with CSS instead of inline markup.
+- Highlight the center package with a floating `For Marketing` label, stronger shadow, visible outline, and slight elevation.
+- Use synchronized descriptive classes and keep all presentation in `assets/css/app.css`.
+- Use `theme.json` variables for colors, spacing, typography, borders, shadows, and radii.
+- Do not add inline HTML styles or serialized block `style` attributes.
+- Translate and escape every visible PHP string with the `lumintra-starter-theme` text domain.
+
+Acceptance criteria:
+
+- Displays three columns on desktop, two on tablet, and one on mobile.
+- Maintains equal card heights within each row and consistent preset-based spacing.
+- Renders all declared custom classes in the saved HTML.
+- Uses only native Gutenberg blocks and no custom JavaScript.
+- Preserves valid block serialization.
+- Passes PHP, JSON, class synchronization, design-token, and responsive browser validation.
 
 ## Phase 5 Validation and Testing
 

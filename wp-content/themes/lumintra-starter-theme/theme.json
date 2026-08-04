@@ -7,6 +7,21 @@
 			"backgroundImage": true,
 			"backgroundSize": true
 		},
+		"border": {
+			"radius": false,
+			"radiusSizes": [
+				{
+					"name": "Card",
+					"size": "0.5rem",
+					"slug": "card"
+				},
+				{
+					"name": "Pill",
+					"size": "50px",
+					"slug": "pill"
+				}
+			]
+		},
 		"color": {
 			"custom": false,
 			"customDuotone": false,
@@ -102,6 +117,21 @@
 				}
 			]
 		},
+		"shadow": {
+			"defaultPresets": false,
+			"presets": [
+				{
+					"name": "Card",
+					"shadow": "0 0.25rem 1rem rgba(24, 24, 27, 0.08)",
+					"slug": "card"
+				},
+				{
+					"name": "Card Featured",
+					"shadow": "0 1rem 2rem rgba(24, 24, 27, 0.16)",
+					"slug": "card-featured"
+				}
+			]
+		},
 		"typography": {
 			"customFontSize": false,
 			"defaultFontSizes": false,
@@ -189,6 +219,13 @@
 				}
 			]
 		},
+		"custom": {
+			"border": {
+				"width": {
+					"thin": "1px"
+				}
+			}
+		},
 		"useRootPaddingAwareAlignments": true
 	},
 	"styles": {
@@ -200,7 +237,7 @@
 			"button": {
 				"border": {
 					"color": "var:preset|color|primary",
-					"radius": "50px",
+					"radius": "var:preset|border-radius|pill",
 					"width": "1px"
 				},
 				"color": {
@@ -278,7 +315,7 @@
 		"blocks": {
 			"core/image": {
 				"border": {
-					"radius": "0.5rem"
+					"radius": "var:preset|border-radius|card"
 				}
 			},
 			"core/navigation": {

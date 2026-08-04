@@ -148,3 +148,116 @@
 		grid-template-columns: minmax(0, 1fr);
 	}
 }
+
+/*
+ * Pricing.
+ */
+.lumintra-pricing.wp-block-group {
+	padding-top: var(--wp--preset--spacing--80);
+	padding-bottom: var(--wp--preset--spacing--80);
+}
+
+.lumintra-pricing-section-badge,
+.lumintra-package-badge,
+.lumintra-featured-package-label {
+	margin: 0;
+	padding: var(--wp--preset--spacing--10) var(--wp--preset--spacing--30);
+	border-radius: var(--wp--preset--border-radius--pill);
+}
+
+.lumintra-pricing-grid.wp-block-group {
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	align-items: stretch;
+	gap: var(--wp--preset--spacing--50);
+	margin-top: var(--wp--preset--spacing--80);
+}
+
+.lumintra-pricing-column.wp-block-group {
+	position: relative;
+	height: 100%;
+}
+
+.lumintra-pricing-card.wp-block-group {
+	box-sizing: border-box;
+	height: 100%;
+	gap: var(--wp--preset--spacing--50);
+	padding: var(--wp--preset--spacing--60);
+	border: var(--wp--custom--border--width--thin) solid var(--wp--preset--color--border);
+	border-radius: var(--wp--preset--border-radius--card);
+	box-shadow: var(--wp--preset--shadow--card);
+}
+
+.lumintra-package-badge {
+	align-self: flex-start;
+	background: var(--wp--preset--color--surface);
+}
+
+.lumintra-pricing-features {
+	display: grid;
+	gap: var(--wp--preset--spacing--30);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.lumintra-pricing-features li {
+	position: relative;
+	padding-left: var(--wp--preset--spacing--50);
+}
+
+.lumintra-pricing-features li::before {
+	position: absolute;
+	top: var(--wp--preset--spacing--20);
+	left: 0;
+	width: var(--wp--preset--spacing--20);
+	height: var(--wp--preset--spacing--10);
+	border-bottom: var(--wp--custom--border--width--thin) solid var(--wp--preset--color--primary);
+	border-left: var(--wp--custom--border--width--thin) solid var(--wp--preset--color--primary);
+	content: "";
+	transform: rotate(-45deg);
+}
+
+.lumintra-pricing-cta.wp-block-buttons {
+	width: 100%;
+	margin-top: auto;
+}
+
+.lumintra-pricing-cta .wp-block-button,
+.lumintra-pricing-cta .wp-block-button__link {
+	width: 100%;
+}
+
+.lumintra-pricing-column.is-featured {
+	z-index: 1;
+	transform: translateY(calc(var(--wp--preset--spacing--20) * -1));
+}
+
+.lumintra-pricing-column.is-featured .lumintra-pricing-card {
+	border-color: var(--wp--preset--color--primary);
+	box-shadow: var(--wp--preset--shadow--card-featured);
+}
+
+.lumintra-featured-package-label {
+	position: absolute;
+	z-index: 2;
+	top: -15px;
+	left: 50%;
+	white-space: nowrap;
+	transform: translateX(-50%);
+}
+
+@media (max-width: 1024px) {
+	.lumintra-pricing-grid.wp-block-group {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 600px) {
+	.lumintra-pricing-grid.wp-block-group {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.lumintra-pricing-column.is-featured {
+		margin-top: 1em;
+	}
+}
