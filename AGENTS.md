@@ -22,8 +22,12 @@ The theme must support rapid development of 3–5-page SMB marketing websites.
 - Use theme.json for design tokens and global block styles.
 - Use WordPress preset variables for colors, typography, spacing, and widths.
 - Minimize custom CSS.
-- Do not hard-code arbitrary colors or spacing inside patterns.
 - Ensure editor and frontend styles remain visually consistent.
+- Do not hard-code arbitrary colors or spacing inside patterns and blocks.
+- Do not add inline styles on patterns.
+  - Add a descriptive class that identifies that block and style in app.css
+  - Use presets set in theme.json
+  - Make sure the class renders in rendered html
 
 ## Client editing
 
