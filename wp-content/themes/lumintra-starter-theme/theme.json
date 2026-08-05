@@ -2,7 +2,8 @@
 	"$schema": "https://schemas.wp.org/trunk/theme.json",
 	"version": 3,
 	"settings": {
-		"appearanceTools": false,
+		"appearanceTools": true,
+		"useRootPaddingAwareAlignments": true,
 		"background": {
 			"backgroundImage": true,
 			"backgroundSize": true
@@ -68,7 +69,7 @@
 			]
 		},
 		"layout": {
-			"contentSize": "760px",
+			"contentSize": "800px",
 			"wideSize": "1280px"
 		},
 		"spacing": {
@@ -225,8 +226,7 @@
 					"thin": "1px"
 				}
 			}
-		},
-		"useRootPaddingAwareAlignments": true
+		}
 	},
 	"styles": {
 		"color": {
