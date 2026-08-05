@@ -75,7 +75,7 @@ The global block gap and horizontal root padding use preset `40`. Custom spacing
 ## Files and directories
 
 - `style.css` contains only the required WordPress theme header and compatibility metadata.
-- `functions.php` guards against direct access, loads the `lumintra-starter-theme` text domain, and enqueues the shared application stylesheet for the frontend and block editor.
+- `functions.php` guards against direct access, loads the `lumintra-starter-theme` text domain, enqueues the shared application stylesheet for the frontend and block editor, and loads the versioned frontend application script after its Calendly dependency.
 - `theme.json` defines the version 3 design system, editor restrictions, content widths, global styles, and registered template parts.
 - `templates/index.html` is the required fallback template. It renders the global header and footer around an inherited post query with pagination and an empty-results message.
 - `templates/page.html` renders singular pages with the title, featured image, and editable post content.
@@ -92,6 +92,7 @@ The global block gap and horizontal root padding use preset `40`. Custom spacing
 - `assets/images/hero-workspace.svg` is the local, replaceable placeholder image used by the split hero pattern.
 - `assets/images/process-*.svg` provides the four local process-card icons.
 - `assets/css/app.css` contains narrowly scoped theme styles that cannot be expressed through `theme.json`, including responsive visibility utilities, FAQ presentation, and the four-, two-, and one-column process grid.
+- `assets/js/app.js` initializes Calendly popup booking links on the frontend. It is enqueued in the footer after the external Calendly widget and uses the file modification time for cache versioning.
 - `theme.json` also defines reusable card and pill radius presets, card shadow presets, and a generated thin-border variable for CSS components.
 - `ROADMAP.md` defines the implementation phases and acceptance criteria for the starter theme and reusable components.
 - `CHANGELOG.md` records notable theme changes by version.
@@ -116,6 +117,8 @@ The global block gap and horizontal root padding use preset `40`. Custom spacing
 - The Icon Cards layout depends on the serialized `lumintra-icon-cards-*` and `lumintra-icon-card*` classes remaining synchronized with the rendered block classes.
 - The `body` typography preset in `theme.json` currently uses the unitless value `1` for its size and fluid maximum, while this README documents `1.125rem`. The preset should be corrected before production because unitless CSS font sizes are invalid.
 - The existing Hero Centered, Hero Split, and FAQ patterns still contain inline or serialized styles from earlier development. They should be migrated to synchronized classes in `assets/css/app.css`.
+- The Calendly widget assets and `assets/js/app.js` are loaded on every frontend page, including pages without a `.calendly-booking-button` link. Conditional loading would reduce unnecessary network requests.
+- The Calendly URL in `assets/js/app.js` still contains the `YOUR-USERNAME/YOUR-EVENT` placeholder and must be configured before booking links can open a real event.
 
 ## Validation
 
@@ -136,3 +139,4 @@ The initial scaffold and design-system update were checked for:
 - Pricing pattern PHP syntax, translation escaping, block serialization, class synchronization, native list usage, CTA alignment, featured-card treatment, design-token output, and responsive column counts
 - Expected move and remove locks for Hero Centered, Hero Split, FAQ Accordion, and How It Works, with Pricing left unlocked
 - Icon Cards pattern PHP syntax, translation escaping, block serialization, exact card structure, unlocked editing, class synchronization, preset usage, and responsive column counts
+- Frontend application script registration, Calendly dependency ordering, footer loading, and file modification time versioning

@@ -4,6 +4,12 @@ All notable changes to Lumintra Starter Theme are documented in this file.
 
 ## [1.0.0] - 2026-08-03
 
+### Frontend scripts
+
+- Enqueued `assets/js/app.js` in the footer with file modification time cache versioning.
+- Loaded the application script after the Calendly widget dependency.
+- Documented the global asset loading and placeholder Calendly URL limitations.
+
 ### Icon Cards pattern
 
 - Added a reusable four-card pattern with replaceable icons, editable headings, and editable descriptions.
