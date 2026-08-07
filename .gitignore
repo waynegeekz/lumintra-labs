@@ -47,3 +47,9 @@ wp-config.php
 # uncomment the next line
 #/wp-content/themes
 local-xdebuginfo.php
+
+.htaccess.bk
+
+wp-content/ai1wm-backups/
+
+wp-content/litespeed/
