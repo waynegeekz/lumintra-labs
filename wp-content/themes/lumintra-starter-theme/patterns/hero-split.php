@@ -12,10 +12,10 @@
  */
 ?>
 
-<!-- wp:group {"tagName":"section","metadata":{"name":"Hero Split"},"align":"full","lock":{"move":true,"remove":true},"style":{"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}}},"backgroundColor":"background","layout":{"type":"constrained"}} -->
-<section class="wp-block-group lum-block-group alignfull has-background-background-color has-background" style="padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)">
-	<!-- wp:columns {"align":"wide","verticalAlignment":"center","lock":{"move":true,"remove":true},"style":{"spacing":{"blockGap":{"left":"var:preset|spacing|70"}}}} -->
-	<div class="wp-block-columns alignwide are-vertically-aligned-center">
+<!-- wp:group {"tagName":"section","metadata":{"name":"Hero Split"},"align":"full","lock":{"move":false,"remove":false},"style":{"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}}},"backgroundColor":"background","layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignfull has-background-background-color has-background" style="padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)">
+	<!-- wp:columns {"layout":{"type":"constrained"},"align":wide","verticalAlignment":"center","lock":{"move":true,"remove":true},"style":{"spacing":{"blockGap":{"left":"var:preset|spacing|70"}}}} -->
+	<div class="wp-block-columns are-vertically-aligned-center alignwide">
 		<!-- wp:column {"verticalAlignment":"center","width":"50%","lock":{"move":true,"remove":true}} -->
 		<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:50%">
 			<!-- wp:paragraph {"textColor":"primary","fontSize":"small"} -->
