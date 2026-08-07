@@ -96,6 +96,17 @@ main.has-global-padding {
 }
 
 
+@media screen and (max-width: 800px) {
+
+.nf-form-cont {
+	padding: var(--wp--preset--spacing--60) 1.5em 0 1.5em;
+
+}
+
+}
+
+
+
 /**
 * Navigation block fix
 */
