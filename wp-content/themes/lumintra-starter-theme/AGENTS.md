@@ -16,9 +16,9 @@ This theme is the base of every Lumintra project. The whole WordPress site is cl
 
 ## Running checks
 
-All commands run from this folder. `docs/agents/testing-and-qa.md` lists them: `composer qa` for PHP and JS lint plus PHPStan, `npm run test:e2e` for browser tests.
+All commands run from this folder. `docs/agents/testing-and-qa.md` lists them: `composer qa` for PHP lint plus PHPStan, `npm run test:e2e` for browser tests.
 
-Browser tests log in with the credentials in the site-root `.env` (`app/public/.env`, copy of `.env.example`). If `.env` is missing or login fails, ask the user. Never commit `.env` or print the password.
+Browser tests log in with the credentials in the `.env` in this theme folder (copy of `.env.example`). If `.env` is missing or login fails, ask the user. Never commit `.env` or print the password.
 
 ## Task guides
 
