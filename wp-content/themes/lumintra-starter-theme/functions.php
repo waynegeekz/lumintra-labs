@@ -68,19 +68,63 @@ add_action('init', function (): void {
 });
 
 
+
+
+
 /**
- * Enqueues the theme frontend script, assets/js/app.js.
+ * Enqueues the theme's frontend application script.
  *
  * @return void
  */
-function lumintra_enqueue_app_script(): void {
+function lumina_enqueue_app_script()
+{
+
+	$script_path = get_theme_file_path( '/assets/js/app.js' );
+
+	if ( ! file_exists( $script_path ) ) {
+		return;
+	}
+
 	wp_enqueue_script(
 		'lumintra-app',
 		get_theme_file_uri( '/assets/js/app.js' ),
-		array(),
-		(string) filemtime( get_theme_file_path( '/assets/js/app.js' ) ),
-		array( 'in_footer' => true )
+		array( 'calendly-widget' ),
+		(string) filemtime( $script_path ),
+		true
 	);
+
 }
 
-add_action( 'wp_enqueue_scripts', 'lumintra_enqueue_app_script' );
+add_action( 'wp_enqueue_scripts', 'lumina_enqueue_app_script' );
+
+
+
+
+
+function lumintra_enqueue_calendly_assets(): void
+{
+
+	wp_enqueue_style(
+		'calendly-widget',
+		'https://assets.calendly.com/assets/external/widget.css',
+		[],
+		[
+			'in_footer' => true,
+			'strategy'  => 'defer',
+		]
+	);
+
+	wp_enqueue_script(
+		'calendly-widget',
+		'https://assets.calendly.com/assets/external/widget.js',
+		[],
+		null,
+		[
+			'in_footer' => true,
+			'strategy'  => 'defer',
+		]
+	);
+
+}
+
+add_action('wp_enqueue_scripts', 'lumintra_enqueue_calendly_assets');

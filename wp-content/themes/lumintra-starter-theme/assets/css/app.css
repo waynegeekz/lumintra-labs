@@ -481,3 +481,15 @@ footer .wp-block-navigation__container + .wp-block-buttons {
 		grid-template-columns: minmax(0, 1fr);
 	}
 }
+
+
+
+/*
+* Calendly Styles
+*/
+.lumintra-calendly {
+	min-width: 20rem;
+	height: 43.75rem;
+}
+
+.calendly-inline-widget { overflow-y: hidden !important; }
