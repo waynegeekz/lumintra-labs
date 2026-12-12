@@ -66,3 +66,21 @@ add_action('init', function (): void {
 	$theme->delete_pattern_cache();
 
 });
+
+
+/**
+ * Enqueues the theme frontend script, assets/js/app.js.
+ *
+ * @return void
+ */
+function lumintra_enqueue_app_script(): void {
+	wp_enqueue_script(
+		'lumintra-app',
+		get_theme_file_uri( '/assets/js/app.js' ),
+		array(),
+		(string) filemtime( get_theme_file_path( '/assets/js/app.js' ) ),
+		array( 'in_footer' => true )
+	);
+}
+
+add_action( 'wp_enqueue_scripts', 'lumintra_enqueue_app_script' );
